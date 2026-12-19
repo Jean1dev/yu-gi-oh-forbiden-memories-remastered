@@ -233,6 +233,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "mai-valentine",
+    name: "Mai Valentine",
+    fmDuelistId: 11,
+    handSize: 10,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 120,
+        hash: "ccd7f1dbdb79942f92a32f87dddce997d8eb5edd97988bbf434999b0ab7a0417",
+      },
+      common: {
+        count: 40,
+        hash: "6fccbfb47d9ac34a1be87546a33697dd651505a3f9c66b631c879d3c04de46d9",
+      },
+      "sa-pow": {
+        count: 53,
+        hash: "ae22ad38847461b3210d2bcf25e5b4162f919e690f4a3078b80ca8de47ef7f47",
+      },
+      "sa-tec": {
+        count: 39,
+        hash: "1cbc766315f4c06a785af7a49f90f2544da12c2bbce59ac5dad7b547c9ca2bfb",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -262,6 +288,7 @@ describe("roster integration", () => {
         "heishin",
         "rex-raptor",
         "weevil-underwood",
+        "mai-valentine",
         "test-duelist",
       ]),
     );
@@ -288,6 +315,7 @@ describe("roster integration", () => {
     "heishin",
     "rex-raptor",
     "weevil-underwood",
+    "mai-valentine",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
