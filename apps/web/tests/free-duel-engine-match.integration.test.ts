@@ -54,6 +54,7 @@ async function advanceToPlayerMain(
 const ENGINE_FINISH_DUELISTS = [
   "simon-muran",
   "villager1",
+  "villager2",
   // engine-finish:end
 ] as const;
 

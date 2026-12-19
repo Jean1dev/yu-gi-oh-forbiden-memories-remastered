@@ -86,6 +86,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "villager2",
+    name: "Villager2",
+    fmDuelistId: 5,
+    handSize: 5,
+    difficulty: "easy",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 165,
+        hash: "b79fd3f3db65a684207ead0fafa07caf3be23145c80ae60a071072ccc21a2664",
+      },
+      common: {
+        count: 82,
+        hash: "9013e9c801d7e7d3058e3d3171b79352f1a3c7fab4bb887ca67e4e560cbd2ec0",
+      },
+      "sa-pow": {
+        count: 133,
+        hash: "8ac8c58a1b95f28407b909992721d1acfee8162cf553564193d115cd909932ca",
+      },
+      "sa-tec": {
+        count: 83,
+        hash: "1fcbbd5da263cfa8e6d52a16f59fe3b8105db1f5a6b82b6075227454bb77ca0f",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -109,6 +135,7 @@ describe("roster integration", () => {
         "teana",
         "simon-muran",
         "villager1",
+        "villager2",
         "test-duelist",
       ]),
     );
@@ -129,6 +156,7 @@ describe("roster integration", () => {
     "meadow-mage",
     "simon-muran",
     "villager1",
+    "villager2",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
