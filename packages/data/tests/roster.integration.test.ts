@@ -533,6 +533,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "high-mage-anubisius",
+    name: "High Mage Anubisius",
+    fmDuelistId: 24,
+    handSize: 16,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 167,
+        hash: "da5d7f882868e5419363791cf03dae0f80707f3d6c55dced9a03a15151487f1b",
+      },
+      common: {
+        count: 77,
+        hash: "88a0cb7d1daf78e638cb289ca6a734f4d1e2c983996df766cc6dcf7759fef138",
+      },
+      "sa-pow": {
+        count: 78,
+        hash: "c822e739a062a58367cf031ba233081625f618c4efed2630f9657779f5c6c414",
+      },
+      "sa-tec": {
+        count: 82,
+        hash: "cdbff78316fde738c833418589220b3e9ffc7bb5fc5c40f69714416434ecc329",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -574,6 +600,7 @@ describe("roster integration", () => {
         "teana-2nd",
         "ocean-mage",
         "high-mage-secmeton",
+        "high-mage-anubisius",
         "test-duelist",
       ]),
     );
@@ -612,6 +639,7 @@ describe("roster integration", () => {
     "teana-2nd",
     "ocean-mage",
     "high-mage-secmeton",
+    "high-mage-anubisius",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
