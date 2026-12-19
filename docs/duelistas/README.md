@@ -98,3 +98,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Mountain Mage](mountain-mage.md) — média, id 25, Dragons e Winged Beasts com Mountain
 - [Desert Mage](desert-mage.md) — média, id 27, Zombies, Rocks e Dinosaurs com Wasteland
 - [High Mage Martis](high-mage-martis.md) — difícil, id 28, guardião do deserto com Zoa, Summoned Skull e Wasteland
+- [High Mage Kepura](high-mage-kepura.md) — difícil, id 30, guardião dos campos com Gate Guardian, B. Skull Dragon e Sogen

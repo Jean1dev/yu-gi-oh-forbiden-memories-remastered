@@ -631,6 +631,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "high-mage-kepura",
+    name: "High Mage Kepura",
+    fmDuelistId: 30,
+    handSize: 16,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 165,
+        hash: "d99c0caba9bdcdab1717eae22a255db467ec1cdadee7558987cc3f5e7142a3a6",
+      },
+      common: {
+        count: 45,
+        hash: "4f52d717120558f1688637c7161b70bcc1cd82e8aee39f99b5ba02893d9a657e",
+      },
+      "sa-pow": {
+        count: 53,
+        hash: "20720407a5cfe337c1c8f732830196ced5cf520f654aa8abdf2dbf25b479ba26",
+      },
+      "sa-tec": {
+        count: 32,
+        hash: "6aa71dd03711305afa972f74a1141b03e0472c2fc75bf122641b91cb35888849",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -676,6 +702,7 @@ describe("roster integration", () => {
         "mountain-mage",
         "desert-mage",
         "high-mage-martis",
+        "high-mage-kepura",
         "test-duelist",
       ]),
     );
@@ -718,6 +745,7 @@ describe("roster integration", () => {
     "mountain-mage",
     "desert-mage",
     "high-mage-martis",
+    "high-mage-kepura",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
