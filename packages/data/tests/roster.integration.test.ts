@@ -775,6 +775,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "duel-master-k",
+    name: "Duel Master K",
+    fmDuelistId: 39,
+    handSize: 15,
+    difficulty: "easy",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 32, hash: "4598a909a5cab6521d624fe4a23cc919936e6010a9c989a37f1b38fa4eec7659" },
+      common: {
+        count: 102,
+        hash: "c96727c02b0068d89675ddaea713dee5601ba709fd90043245d7871ef09f54be",
+      },
+      "sa-pow": {
+        count: 136,
+        hash: "fab77fc7ea801d9bfbba0262acf1d508c434972cd6a73f2765fa6a8240bf272e",
+      },
+      "sa-tec": {
+        count: 101,
+        hash: "1e23ac721bdca11b762a85fccb050631a2ec700d769c048de4a7e07cf61c9463",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -826,6 +849,7 @@ describe("roster integration", () => {
         "guardian-sebek",
         "heishin-2nd",
         "darknite",
+        "duel-master-k",
         "test-duelist",
       ]),
     );
@@ -874,6 +898,7 @@ describe("roster integration", () => {
     "guardian-sebek",
     "heishin-2nd",
     "darknite",
+    "duel-master-k",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

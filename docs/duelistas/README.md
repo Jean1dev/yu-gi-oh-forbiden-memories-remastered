@@ -104,3 +104,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Guardian Sebek](guardian-sebek.md) — difícil, id 33, guardião do trecho final com Metalzoa e Machine Conversion Factory
 - [Heishin 2nd](heishin-2nd.md) — difícil, id 35, segundo encontro com Heishin, Megamorph, Raigeki e Exodia
 - [DarkNite](darknite.md) — difícil, id 37, todos os terrenos, armadilhas e dragões de elite
+- [Duel Master K](duel-master-k.md) — fácil, id 39, duelista extra com o mesmo pool de Simon Muran

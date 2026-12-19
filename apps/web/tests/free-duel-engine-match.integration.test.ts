@@ -82,6 +82,7 @@ const ENGINE_FINISH_DUELISTS = [
   "guardian-sebek",
   "heishin-2nd",
   "darknite",
+  "duel-master-k",
   // engine-finish:end
 ] as const;
 
