@@ -138,6 +138,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "seto",
+    name: "Seto",
+    fmDuelistId: 7,
+    handSize: 10,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 81, hash: "c69a4a0ddbb3dc51801c8e79aca63719a93380f1b3a4a6b7657ad698e90f6643" },
+      common: {
+        count: 84,
+        hash: "4c90cc146cdeaefff7f54a0290de1b3386899d5d1a1f59196eab4d19757ef149",
+      },
+      "sa-pow": {
+        count: 84,
+        hash: "af8e31297673dd3f054a9e2bebc111e071a6c219e734bc7a270c5af866ca1037",
+      },
+      "sa-tec": {
+        count: 95,
+        hash: "6eb1726379d6f060754aa4a70e8db27308f72f685f04413eb5f846d9936fa630",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -163,6 +186,7 @@ describe("roster integration", () => {
         "villager1",
         "villager2",
         "villager3",
+        "seto",
         "test-duelist",
       ]),
     );
@@ -185,6 +209,7 @@ describe("roster integration", () => {
     "villager1",
     "villager2",
     "villager3",
+    "seto",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

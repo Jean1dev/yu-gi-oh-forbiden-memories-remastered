@@ -78,3 +78,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Villager1](villager1.md) — fácil, id 4, aldeão inicial com monstros fracos de 250–400 ATK
 - [Villager2](villager2.md) — fácil, id 5, aldeão com pool largo de Zombies e Aquas e Final Flame
 - [Villager3](villager3.md) — fácil, id 6, aldeão com pool largo de Aquas e Red Medicine
+- [Seto](seto.md) — média, id 7, primeiro encontro com Seto, Gaia e La Jinn
