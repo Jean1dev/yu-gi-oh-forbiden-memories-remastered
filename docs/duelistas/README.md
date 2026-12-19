@@ -75,3 +75,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [High Mage Atenza](high-mage-atenza.md) — difícil, id 26, guardião das montanhas com dragões e Mountain
 - [Guardian Neku](guardian-neku.md) — difícil, id 34, guardião do trecho final com Fiends, Skull Knight e Yami
 - [Simon Muran](simon-muran.md) — fácil, id 1, o primeiro adversário do jogo, Sparks e monstros de 250–500 ATK
+- [Villager1](villager1.md) — fácil, id 4, aldeão inicial com monstros fracos de 250–400 ATK

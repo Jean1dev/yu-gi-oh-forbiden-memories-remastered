@@ -53,6 +53,7 @@ async function advanceToPlayerMain(
 // Ported duelists whose engine match is the shared one below.
 const ENGINE_FINISH_DUELISTS = [
   "simon-muran",
+  "villager1",
   // engine-finish:end
 ] as const;
 
