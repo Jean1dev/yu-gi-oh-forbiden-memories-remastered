@@ -311,6 +311,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "yami-bakura",
+    name: "Yami Bakura",
+    fmDuelistId: 14,
+    handSize: 14,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 128,
+        hash: "c24914248b7b139402f813017b76f1ac56c74d64a4401bcc52be7d4b0e803c8d",
+      },
+      common: {
+        count: 51,
+        hash: "4dbd2b5340200e598b7d0c5679404a7121671a34a5d97d59b562471c0fc0cdf4",
+      },
+      "sa-pow": {
+        count: 50,
+        hash: "584cf4ce3c6a3f7da0643a00929eb48c06d925ea5f8c9ba4b59af34b5099b894",
+      },
+      "sa-tec": {
+        count: 70,
+        hash: "86cf6429915f9abc48097b157267235fd540dd4567c1093bd6ce89e3e2f2be6b",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -343,6 +369,7 @@ describe("roster integration", () => {
         "mai-valentine",
         "bandit-keith",
         "shadi",
+        "yami-bakura",
         "test-duelist",
       ]),
     );
@@ -372,6 +399,7 @@ describe("roster integration", () => {
     "mai-valentine",
     "bandit-keith",
     "shadi",
+    "yami-bakura",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
