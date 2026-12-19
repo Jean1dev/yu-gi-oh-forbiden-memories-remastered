@@ -559,6 +559,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "mountain-mage",
+    name: "Mountain Mage",
+    fmDuelistId: 25,
+    handSize: 14,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 53, hash: "e3dec4b75ba648589cb610f6272f88530b30b81e777c3f4e2fcf5e65eba56336" },
+      common: {
+        count: 58,
+        hash: "7cb0f25c80ef06f1586c80167d03146fa19f2e0ef55913a01b19acc9f82da00d",
+      },
+      "sa-pow": {
+        count: 60,
+        hash: "49c0792f504e42829efdca44e5517ac39d3e0825640e3315e0a8fe724040fa52",
+      },
+      "sa-tec": {
+        count: 77,
+        hash: "9deccb0b2a61b7ed950edaa0766246481637b35309462572e33cd1e8b3f15cac",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -601,6 +624,7 @@ describe("roster integration", () => {
         "ocean-mage",
         "high-mage-secmeton",
         "high-mage-anubisius",
+        "mountain-mage",
         "test-duelist",
       ]),
     );
@@ -640,6 +664,7 @@ describe("roster integration", () => {
     "ocean-mage",
     "high-mage-secmeton",
     "high-mage-anubisius",
+    "mountain-mage",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
