@@ -112,6 +112,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "villager3",
+    name: "Villager3",
+    fmDuelistId: 6,
+    handSize: 5,
+    difficulty: "easy",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 169,
+        hash: "4a39d6d32bb7cdd088811a5cd5e1e44896180173c14c34b40464ea1d398a606a",
+      },
+      common: {
+        count: 102,
+        hash: "c96727c02b0068d89675ddaea713dee5601ba709fd90043245d7871ef09f54be",
+      },
+      "sa-pow": {
+        count: 136,
+        hash: "fab77fc7ea801d9bfbba0262acf1d508c434972cd6a73f2765fa6a8240bf272e",
+      },
+      "sa-tec": {
+        count: 101,
+        hash: "1e23ac721bdca11b762a85fccb050631a2ec700d769c048de4a7e07cf61c9463",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -136,6 +162,7 @@ describe("roster integration", () => {
         "simon-muran",
         "villager1",
         "villager2",
+        "villager3",
         "test-duelist",
       ]),
     );
@@ -157,6 +184,7 @@ describe("roster integration", () => {
     "simon-muran",
     "villager1",
     "villager2",
+    "villager3",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

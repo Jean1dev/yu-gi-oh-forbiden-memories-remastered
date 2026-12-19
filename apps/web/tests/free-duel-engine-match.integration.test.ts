@@ -55,6 +55,7 @@ const ENGINE_FINISH_DUELISTS = [
   "simon-muran",
   "villager1",
   "villager2",
+  "villager3",
   // engine-finish:end
 ] as const;
 
