@@ -96,3 +96,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [High Mage Secmeton](high-mage-secmeton.md) — difícil, id 22, guardião do oceano com Crab Turtle, Suijin e Umi
 - [High Mage Anubisius](high-mage-anubisius.md) — difícil, id 24, guardião da floresta com Great Moth e Forest
 - [Mountain Mage](mountain-mage.md) — média, id 25, Dragons e Winged Beasts com Mountain
+- [Desert Mage](desert-mage.md) — média, id 27, Zombies, Rocks e Dinosaurs com Wasteland

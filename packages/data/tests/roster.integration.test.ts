@@ -582,6 +582,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "desert-mage",
+    name: "Desert Mage",
+    fmDuelistId: 27,
+    handSize: 14,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 58, hash: "66e552503def273fd3d047f70c23adb67097fa2b6532e55a0fa9c5e71c04a2cd" },
+      common: {
+        count: 100,
+        hash: "a531e236eebd56d2d73f904115e225289fd7af1b635f3f49802a2da2b67dfd81",
+      },
+      "sa-pow": {
+        count: 103,
+        hash: "fee864a1fabf21d714118bcc150437f058bab0a6de06aa45593debd6eabcecc1",
+      },
+      "sa-tec": {
+        count: 106,
+        hash: "5ab371a88811cbeffe3eee8b844215202042c49f95543e771faa98a757946177",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -625,6 +648,7 @@ describe("roster integration", () => {
         "high-mage-secmeton",
         "high-mage-anubisius",
         "mountain-mage",
+        "desert-mage",
         "test-duelist",
       ]),
     );
@@ -665,6 +689,7 @@ describe("roster integration", () => {
     "high-mage-secmeton",
     "high-mage-anubisius",
     "mountain-mage",
+    "desert-mage",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
