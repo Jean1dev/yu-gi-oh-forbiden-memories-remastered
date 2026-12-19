@@ -184,6 +184,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "rex-raptor",
+    name: "Rex Raptor",
+    fmDuelistId: 9,
+    handSize: 8,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 83, hash: "c2b5ac192a14884720acf15ecacdfdb42b056cdc0f50730bcb7551af2722533c" },
+      common: {
+        count: 100,
+        hash: "3f8dc66416d29749ea8bb0c0ab71dc7c48ff69a555df212d8a3c2189fac89be4",
+      },
+      "sa-pow": {
+        count: 102,
+        hash: "199f87cb2503be188e177ddb2d92b72424eb8e205a32592ba4e72ce1840f6bbe",
+      },
+      "sa-tec": {
+        count: 106,
+        hash: "435528482e7b84a1adee23ee68b7a0f00d7131d6ba659b7bb511ff5c81c9a5c8",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -211,6 +234,7 @@ describe("roster integration", () => {
         "villager3",
         "seto",
         "heishin",
+        "rex-raptor",
         "test-duelist",
       ]),
     );
@@ -235,6 +259,7 @@ describe("roster integration", () => {
     "villager3",
     "seto",
     "heishin",
+    "rex-raptor",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

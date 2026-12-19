@@ -80,3 +80,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Villager3](villager3.md) — fácil, id 6, aldeão com pool largo de Aquas e Red Medicine
 - [Seto](seto.md) — média, id 7, primeiro encontro com Seto, Gaia e La Jinn
 - [Heishin](heishin.md) — difícil, id 8, o duelo de abertura que o jogador não deve vencer, com Exodia e dragões
+- [Rex Raptor](rex-raptor.md) — média, id 9, Wasteland e Raise Body Heat, com monstros de 600–750 ATK
