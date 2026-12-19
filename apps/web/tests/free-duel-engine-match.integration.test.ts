@@ -67,6 +67,7 @@ const ENGINE_FINISH_DUELISTS = [
   "pegasus",
   "isis",
   "kaiba",
+  "mage-soldier",
   // engine-finish:end
 ] as const;
 

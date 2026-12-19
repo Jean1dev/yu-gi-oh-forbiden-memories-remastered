@@ -412,6 +412,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "mage-soldier",
+    name: "Mage Soldier",
+    fmDuelistId: 18,
+    handSize: 12,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 150,
+        hash: "ab0ae51ff194adad1a823bb10bd1643768e0e6e88b7ebbf1af22be3f68601d35",
+      },
+      common: {
+        count: 76,
+        hash: "46d0c941ab509ed7103dab8d7fa65d4225b9454c2f1d488f9db4b3aea360580c",
+      },
+      "sa-pow": {
+        count: 83,
+        hash: "bd4b1c37cc474d458ced43d3be8bd9aeb3a3dbc8e2a6da10ec86ab763b2e3194",
+      },
+      "sa-tec": {
+        count: 51,
+        hash: "dad2add54f48d53c9e5ef0adfc1dc452bfe811f3485ca78b46a5eaeed7e011aa",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -448,6 +474,7 @@ describe("roster integration", () => {
         "pegasus",
         "isis",
         "kaiba",
+        "mage-soldier",
         "test-duelist",
       ]),
     );
@@ -481,6 +508,7 @@ describe("roster integration", () => {
     "pegasus",
     "isis",
     "kaiba",
+    "mage-soldier",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

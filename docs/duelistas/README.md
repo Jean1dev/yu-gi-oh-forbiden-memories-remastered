@@ -89,3 +89,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Pegasus](pegasus.md) — difícil, id 15, Raigeki, armadilhas e Bickuribox
 - [Isis](isis.md) — difícil, id 16, Aquas, Umi e Swords of Revealing Light
 - [Kaiba](kaiba.md) — difícil, id 17, Blue-eyes White Dragon e Crush Card
+- [Mage Soldier](mage-soldier.md) — média, id 18, Fiends e Aquas com Jirai Gumo
