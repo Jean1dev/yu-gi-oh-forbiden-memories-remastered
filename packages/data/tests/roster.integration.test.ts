@@ -484,6 +484,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "ocean-mage",
+    name: "Ocean Mage",
+    fmDuelistId: 21,
+    handSize: 14,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 87, hash: "3a807b2a53c2bafda6ee74d5d9ce70b1e817c79d692e29c528d68a48dc14088c" },
+      common: {
+        count: 112,
+        hash: "024adec2f7a017706d7ff72b416f808ceba99f849c5668dbf3edab812049593e",
+      },
+      "sa-pow": {
+        count: 120,
+        hash: "2c8ca9e67b9efcd7f4b2b1166dbddd3b24a8248fc4a34e57043803a9bcd1a9f9",
+      },
+      "sa-tec": {
+        count: 122,
+        hash: "5b17393145e6c7a5935ed0cae2996d50b08dd52b9a304a8abed4d45300978092",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -523,6 +546,7 @@ describe("roster integration", () => {
         "mage-soldier",
         "jono-2nd",
         "teana-2nd",
+        "ocean-mage",
         "test-duelist",
       ]),
     );
@@ -559,6 +583,7 @@ describe("roster integration", () => {
     "mage-soldier",
     "jono-2nd",
     "teana-2nd",
+    "ocean-mage",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

@@ -70,6 +70,7 @@ const ENGINE_FINISH_DUELISTS = [
   "mage-soldier",
   "jono-2nd",
   "teana-2nd",
+  "ocean-mage",
   // engine-finish:end
 ] as const;
 
