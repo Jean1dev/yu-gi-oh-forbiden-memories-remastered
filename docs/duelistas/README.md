@@ -102,3 +102,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Labyrinth Mage](labyrinth-mage.md) — difícil, id 31, Stain Storm, armadilhas, Labyrinth Tank e Gate Guardian
 - [Seto 2nd](seto-2nd.md) — difícil, id 32, segundo encontro com Seto, magias de remoção e Gate Guardian
 - [Guardian Sebek](guardian-sebek.md) — difícil, id 33, guardião do trecho final com Metalzoa e Machine Conversion Factory
+- [Heishin 2nd](heishin-2nd.md) — difícil, id 35, segundo encontro com Heishin, Megamorph, Raigeki e Exodia

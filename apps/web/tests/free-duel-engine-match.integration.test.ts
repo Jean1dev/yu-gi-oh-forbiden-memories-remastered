@@ -80,6 +80,7 @@ const ENGINE_FINISH_DUELISTS = [
   "labyrinth-mage",
   "seto-2nd",
   "guardian-sebek",
+  "heishin-2nd",
   // engine-finish:end
 ] as const;
 

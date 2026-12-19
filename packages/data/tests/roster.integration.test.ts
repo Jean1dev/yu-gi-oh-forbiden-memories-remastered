@@ -729,6 +729,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "heishin-2nd",
+    name: "Heishin 2nd",
+    fmDuelistId: 35,
+    handSize: 20,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 74, hash: "fb50ce6161e41a65326c8a442e52235bdd2b69e2d30992170896faa7b499bce8" },
+      common: {
+        count: 70,
+        hash: "420fcd889b130ab7b05a6086c3afd6b0a0abf703ab2540556cb96a97353bdd93",
+      },
+      "sa-pow": {
+        count: 98,
+        hash: "e793303497c43e42eee0d3049b20920f72551004209db4f1d2b16ae8147863ff",
+      },
+      "sa-tec": {
+        count: 86,
+        hash: "eaa9d1e4893106025df4c63f243f99313e641d8c9071eb32461b0c2a41bed8a2",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -778,6 +801,7 @@ describe("roster integration", () => {
         "labyrinth-mage",
         "seto-2nd",
         "guardian-sebek",
+        "heishin-2nd",
         "test-duelist",
       ]),
     );
@@ -824,6 +848,7 @@ describe("roster integration", () => {
     "labyrinth-mage",
     "seto-2nd",
     "guardian-sebek",
+    "heishin-2nd",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
