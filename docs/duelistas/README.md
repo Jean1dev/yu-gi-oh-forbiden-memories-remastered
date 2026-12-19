@@ -87,3 +87,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Shadi](shadi.md) — média, id 13, Aquas de baixo ATK com Umi
 - [Yami Bakura](yami-bakura.md) — média, id 14, Spellcasters e Fairies com Spellbinding Circle
 - [Pegasus](pegasus.md) — difícil, id 15, Raigeki, armadilhas e Bickuribox
+- [Isis](isis.md) — difícil, id 16, Aquas, Umi e Swords of Revealing Light

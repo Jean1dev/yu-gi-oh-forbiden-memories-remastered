@@ -363,6 +363,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "isis",
+    name: "Isis",
+    fmDuelistId: 16,
+    handSize: 16,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 101,
+        hash: "f7d94aefc0197d3c37c854375ec242b27287a4530c860b5c5a60952a19be6d7f",
+      },
+      common: {
+        count: 42,
+        hash: "86bcd6027dd67b54575fc4a91ff62eeb6bed971b1b7f7a47bffeae9258fc6d70",
+      },
+      "sa-pow": {
+        count: 48,
+        hash: "2ce1a83c3dba52f07157100df3a9225f118b7a491d8b545f313253d152b74765",
+      },
+      "sa-tec": {
+        count: 50,
+        hash: "56c8d6fe4eef99de0c164eb24afbef94ad936fe647ace2d8aca9e6a3ccc0131a",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -397,6 +423,7 @@ describe("roster integration", () => {
         "shadi",
         "yami-bakura",
         "pegasus",
+        "isis",
         "test-duelist",
       ]),
     );
@@ -428,6 +455,7 @@ describe("roster integration", () => {
     "shadi",
     "yami-bakura",
     "pegasus",
+    "isis",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
