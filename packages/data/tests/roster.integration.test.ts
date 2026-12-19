@@ -161,6 +161,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "heishin",
+    name: "Heishin",
+    fmDuelistId: 8,
+    handSize: 20,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 64, hash: "9896dde9f8677f84b50f73752ee3b2a60265af9f0710736a5d7eba4692347a39" },
+      common: {
+        count: 70,
+        hash: "420fcd889b130ab7b05a6086c3afd6b0a0abf703ab2540556cb96a97353bdd93",
+      },
+      "sa-pow": {
+        count: 98,
+        hash: "e793303497c43e42eee0d3049b20920f72551004209db4f1d2b16ae8147863ff",
+      },
+      "sa-tec": {
+        count: 86,
+        hash: "eaa9d1e4893106025df4c63f243f99313e641d8c9071eb32461b0c2a41bed8a2",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -187,6 +210,7 @@ describe("roster integration", () => {
         "villager2",
         "villager3",
         "seto",
+        "heishin",
         "test-duelist",
       ]),
     );
@@ -210,6 +234,7 @@ describe("roster integration", () => {
     "villager2",
     "villager3",
     "seto",
+    "heishin",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

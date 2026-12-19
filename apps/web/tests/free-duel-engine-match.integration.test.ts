@@ -57,6 +57,7 @@ const ENGINE_FINISH_DUELISTS = [
   "villager2",
   "villager3",
   "seto",
+  "heishin",
   // engine-finish:end
 ] as const;
 
