@@ -75,6 +75,7 @@ const ENGINE_FINISH_DUELISTS = [
   "high-mage-anubisius",
   "mountain-mage",
   "desert-mage",
+  "high-mage-martis",
   // engine-finish:end
 ] as const;
 

@@ -97,3 +97,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [High Mage Anubisius](high-mage-anubisius.md) — difícil, id 24, guardião da floresta com Great Moth e Forest
 - [Mountain Mage](mountain-mage.md) — média, id 25, Dragons e Winged Beasts com Mountain
 - [Desert Mage](desert-mage.md) — média, id 27, Zombies, Rocks e Dinosaurs com Wasteland
+- [High Mage Martis](high-mage-martis.md) — difícil, id 28, guardião do deserto com Zoa, Summoned Skull e Wasteland

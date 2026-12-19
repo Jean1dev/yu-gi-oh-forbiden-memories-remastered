@@ -605,6 +605,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "high-mage-martis",
+    name: "High Mage Martis",
+    fmDuelistId: 28,
+    handSize: 16,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 120,
+        hash: "c7c2d06cfe75246568e4c7c423a1b6cc7c9180fcb62814b57a029ceebf2dd072",
+      },
+      common: {
+        count: 142,
+        hash: "6a01581fb512ebf9c417c853eeb484aec1be940e6174628ec372058481273b49",
+      },
+      "sa-pow": {
+        count: 149,
+        hash: "81bac3808d0e378d0f283607495d8ceabee1325e24df56d35f67146133e5a788",
+      },
+      "sa-tec": {
+        count: 144,
+        hash: "aff4e13103509efdae90b16b4ed057d534e6fcb506e4f432b3600b82c3c354b1",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -649,6 +675,7 @@ describe("roster integration", () => {
         "high-mage-anubisius",
         "mountain-mage",
         "desert-mage",
+        "high-mage-martis",
         "test-duelist",
       ]),
     );
@@ -690,6 +717,7 @@ describe("roster integration", () => {
     "high-mage-anubisius",
     "mountain-mage",
     "desert-mage",
+    "high-mage-martis",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
