@@ -461,6 +461,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "teana-2nd",
+    name: "Teana 2nd",
+    fmDuelistId: 20,
+    handSize: 10,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 40, hash: "1b4c629e8480720cbb1003f03cd3e18efb20d92e323c9ebc43c4dc277d18bcc3" },
+      common: {
+        count: 13,
+        hash: "534515faa0c1cad3ab2d2a8f47cc6b1a3e503400a44d8031574543a285e680bf",
+      },
+      "sa-pow": {
+        count: 13,
+        hash: "534515faa0c1cad3ab2d2a8f47cc6b1a3e503400a44d8031574543a285e680bf",
+      },
+      "sa-tec": {
+        count: 20,
+        hash: "f40694f0ef3a1d681f4f8a3b6876df0284521c34b6bc785c62a62fbfc656d251",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -499,6 +522,7 @@ describe("roster integration", () => {
         "kaiba",
         "mage-soldier",
         "jono-2nd",
+        "teana-2nd",
         "test-duelist",
       ]),
     );
@@ -534,6 +558,7 @@ describe("roster integration", () => {
     "kaiba",
     "mage-soldier",
     "jono-2nd",
+    "teana-2nd",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
