@@ -389,6 +389,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "kaiba",
+    name: "Kaiba",
+    fmDuelistId: 17,
+    handSize: 16,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 99, hash: "12b96009462d4d1d9d014907524593e8e9ec124afa10fbeafb152a4f23c33c05" },
+      common: {
+        count: 41,
+        hash: "e36fdd8aa912a8bc6fee6e5d96946b3023572ab21d0a09109a08abd27379fecf",
+      },
+      "sa-pow": {
+        count: 42,
+        hash: "3525ef92ebb01cb4845aa861f03de717e13b1a0dafaa0678e2ed11c4d749a83b",
+      },
+      "sa-tec": {
+        count: 52,
+        hash: "d39ef901c0396215c9a1c4ddf03e910040b48072633d18d04ac0991b8f9dda8a",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -424,6 +447,7 @@ describe("roster integration", () => {
         "yami-bakura",
         "pegasus",
         "isis",
+        "kaiba",
         "test-duelist",
       ]),
     );
@@ -456,6 +480,7 @@ describe("roster integration", () => {
     "yami-bakura",
     "pegasus",
     "isis",
+    "kaiba",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
