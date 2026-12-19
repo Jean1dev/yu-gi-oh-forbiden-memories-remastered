@@ -657,6 +657,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "labyrinth-mage",
+    name: "Labyrinth Mage",
+    fmDuelistId: 31,
+    handSize: 16,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 93, hash: "6433e0244585a21c955befcc38c966d3c392bb200c9384721bec5acfc755a0dd" },
+      common: {
+        count: 130,
+        hash: "15b792978200231886b3f39da656d5a5a3c68385a3f9a70a154bbc7708c62701",
+      },
+      "sa-pow": {
+        count: 138,
+        hash: "3b6df7f24bdbb0bc55bdfd67b8bbb20b6ab2a0f931653f70509e3d206c4d5950",
+      },
+      "sa-tec": {
+        count: 138,
+        hash: "5959e4b009b982eed753e14ebaf575d3306d4148e8938ff0acf1fd6d7e2ae047",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -703,6 +726,7 @@ describe("roster integration", () => {
         "desert-mage",
         "high-mage-martis",
         "high-mage-kepura",
+        "labyrinth-mage",
         "test-duelist",
       ]),
     );
@@ -746,6 +770,7 @@ describe("roster integration", () => {
     "desert-mage",
     "high-mage-martis",
     "high-mage-kepura",
+    "labyrinth-mage",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

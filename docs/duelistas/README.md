@@ -99,3 +99,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Desert Mage](desert-mage.md) — média, id 27, Zombies, Rocks e Dinosaurs com Wasteland
 - [High Mage Martis](high-mage-martis.md) — difícil, id 28, guardião do deserto com Zoa, Summoned Skull e Wasteland
 - [High Mage Kepura](high-mage-kepura.md) — difícil, id 30, guardião dos campos com Gate Guardian, B. Skull Dragon e Sogen
+- [Labyrinth Mage](labyrinth-mage.md) — difícil, id 31, Stain Storm, armadilhas, Labyrinth Tank e Gate Guardian
