@@ -84,3 +84,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Weevil Underwood](weevil-underwood.md) — média, id 10, Insects e Forest, Killer Needle e Jirai Gumo
 - [Mai Valentine](mai-valentine.md) — média, id 11, Harpie Lady e Elegant Egotist, Winged Beasts
 - [Bandit Keith](bandit-keith.md) — média, id 12, Machines e Zombies, Metalmorph e Zoa
+- [Shadi](shadi.md) — média, id 13, Aquas de baixo ATK com Umi

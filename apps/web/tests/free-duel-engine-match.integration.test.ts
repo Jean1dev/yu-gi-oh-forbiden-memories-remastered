@@ -62,6 +62,7 @@ const ENGINE_FINISH_DUELISTS = [
   "weevil-underwood",
   "mai-valentine",
   "bandit-keith",
+  "shadi",
   // engine-finish:end
 ] as const;
 

@@ -285,6 +285,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "shadi",
+    name: "Shadi",
+    fmDuelistId: 13,
+    handSize: 12,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 118,
+        hash: "4019893c55bc5f1f41d498fe36dc3e1456ae72c14802d2c416c627b6fe86e1e9",
+      },
+      common: {
+        count: 114,
+        hash: "869d8a0fae541dae54618310ea718701ba555a37646629a2cb11586b17c33331",
+      },
+      "sa-pow": {
+        count: 120,
+        hash: "bc9b4dd660ad557f73301d45c4429ba28b552b3003a7c7a824ffa4d2b3a6fb07",
+      },
+      "sa-tec": {
+        count: 122,
+        hash: "3665597e47595c9b144f4ca317b109e74f5ae701dabb1b4946fa613b1a267710",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -316,6 +342,7 @@ describe("roster integration", () => {
         "weevil-underwood",
         "mai-valentine",
         "bandit-keith",
+        "shadi",
         "test-duelist",
       ]),
     );
@@ -344,6 +371,7 @@ describe("roster integration", () => {
     "weevil-underwood",
     "mai-valentine",
     "bandit-keith",
+    "shadi",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
