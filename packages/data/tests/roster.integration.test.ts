@@ -680,6 +680,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "seto-2nd",
+    name: "Seto 2nd",
+    fmDuelistId: 32,
+    handSize: 18,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 94, hash: "e59e268370fcd8fbdf96837236c2266555079a61dab2c09150e1c0408e8b83a4" },
+      common: {
+        count: 81,
+        hash: "0ce94b26d53c0c98470d268e18f53356fa00ce65dc2bc186ba853684982f342d",
+      },
+      "sa-pow": {
+        count: 95,
+        hash: "fcfa64226afebe7d19902a6afdd089fea4c20309afcd011a84e3cb2c89ca4022",
+      },
+      "sa-tec": {
+        count: 97,
+        hash: "f19ee4967439db76e785d687ab2ad8cbc0c504dc92c4b6513fea05a8705d80dc",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -727,6 +750,7 @@ describe("roster integration", () => {
         "high-mage-martis",
         "high-mage-kepura",
         "labyrinth-mage",
+        "seto-2nd",
         "test-duelist",
       ]),
     );
@@ -771,6 +795,7 @@ describe("roster integration", () => {
     "high-mage-martis",
     "high-mage-kepura",
     "labyrinth-mage",
+    "seto-2nd",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

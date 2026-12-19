@@ -78,6 +78,7 @@ const ENGINE_FINISH_DUELISTS = [
   "high-mage-martis",
   "high-mage-kepura",
   "labyrinth-mage",
+  "seto-2nd",
   // engine-finish:end
 ] as const;
 
