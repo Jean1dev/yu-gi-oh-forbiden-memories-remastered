@@ -438,6 +438,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "jono-2nd",
+    name: "Jono 2nd",
+    fmDuelistId: 19,
+    handSize: 10,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 51, hash: "cb8734175b9226fd5e713ffdbbf2a73cd8440d5ef7358e1a8cc8460997058b34" },
+      common: {
+        count: 51,
+        hash: "cf3af5b797b4e45b3044de20afbd1e748c19e2a5f0ab1c9fd3b39d8c7b2c77b6",
+      },
+      "sa-pow": {
+        count: 56,
+        hash: "ef9c6119ac56917917c644c82d8804cfdbbcd0b433fbb42894f0ff778ea538ff",
+      },
+      "sa-tec": {
+        count: 60,
+        hash: "e68a38df3c3f54748a6268c0bd55b32af5598699c9f4c4f0f46c3e289d2e4c8e",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -475,6 +498,7 @@ describe("roster integration", () => {
         "isis",
         "kaiba",
         "mage-soldier",
+        "jono-2nd",
         "test-duelist",
       ]),
     );
@@ -509,6 +533,7 @@ describe("roster integration", () => {
     "isis",
     "kaiba",
     "mage-soldier",
+    "jono-2nd",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

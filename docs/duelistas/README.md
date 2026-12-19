@@ -90,3 +90,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Isis](isis.md) — difícil, id 16, Aquas, Umi e Swords of Revealing Light
 - [Kaiba](kaiba.md) — difícil, id 17, Blue-eyes White Dragon e Crush Card
 - [Mage Soldier](mage-soldier.md) — média, id 18, Fiends e Aquas com Jirai Gumo
+- [Jono 2nd](jono-2nd.md) — média, id 19, Red-eyes B. Dragon e Warriors de 1800 ATK
