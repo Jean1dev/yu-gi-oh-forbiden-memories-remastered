@@ -752,6 +752,29 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "darknite",
+    name: "DarkNite",
+    fmDuelistId: 37,
+    handSize: 20,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 91, hash: "8915818019805abce7e8efe2a319c5a850d72c29705a990357576d184ef83d12" },
+      common: {
+        count: 79,
+        hash: "f8b27a429608fcda6a50f5fca7dd677db0b5de002708abfd3565ebd29c8e061a",
+      },
+      "sa-pow": {
+        count: 81,
+        hash: "8c8ac95cfc7fa62e7a8b969a2fb7865aeeb852c7bbaf3c6ba9fd93131adb3ac3",
+      },
+      "sa-tec": {
+        count: 80,
+        hash: "3f43d2452447d72e7a52f7a88acb7b1bfdb417047787da36f6747daba33a37d9",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -802,6 +825,7 @@ describe("roster integration", () => {
         "seto-2nd",
         "guardian-sebek",
         "heishin-2nd",
+        "darknite",
         "test-duelist",
       ]),
     );
@@ -849,6 +873,7 @@ describe("roster integration", () => {
     "seto-2nd",
     "guardian-sebek",
     "heishin-2nd",
+    "darknite",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
