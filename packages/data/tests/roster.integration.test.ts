@@ -259,6 +259,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "bandit-keith",
+    name: "Bandit Keith",
+    fmDuelistId: 12,
+    handSize: 12,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 124,
+        hash: "2155667a00cd10ece02c5423d5a54526032e84d2d5d39e86db01470f60799fc8",
+      },
+      common: {
+        count: 48,
+        hash: "0d0cf8c96d9375f87ad7387f18a8c945a98064a895b2ca3d3c746e0d3ac576e9",
+      },
+      "sa-pow": {
+        count: 61,
+        hash: "5481b08c33a9fdcc900f6e67c3b7bb9862c03369aec4f5e33d95273d446a3858",
+      },
+      "sa-tec": {
+        count: 53,
+        hash: "50949828f8fbabd3621950af2759f81eb3dd7990539b8390627262c24aad9216",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -289,6 +315,7 @@ describe("roster integration", () => {
         "rex-raptor",
         "weevil-underwood",
         "mai-valentine",
+        "bandit-keith",
         "test-duelist",
       ]),
     );
@@ -316,6 +343,7 @@ describe("roster integration", () => {
     "rex-raptor",
     "weevil-underwood",
     "mai-valentine",
+    "bandit-keith",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
