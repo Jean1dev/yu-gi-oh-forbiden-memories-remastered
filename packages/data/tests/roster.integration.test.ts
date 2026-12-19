@@ -337,6 +337,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "pegasus",
+    name: "Pegasus",
+    fmDuelistId: 15,
+    handSize: 16,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 100,
+        hash: "66327b715ceaafa0d166311dc590c2755bf618415d3377de4ca559eefe00349f",
+      },
+      common: {
+        count: 52,
+        hash: "8e0c7fcda461d92a1050c0bf99503822af707c961660f26c974dd8259cc9692e",
+      },
+      "sa-pow": {
+        count: 60,
+        hash: "abe6bb0c9c249500837f06b094f4b66f703663e8bef6371bf93937ce06e2cca8",
+      },
+      "sa-tec": {
+        count: 57,
+        hash: "f8a9baa7fdfdecc384ddd843e63538510072e4e6bd974d4773366329b2980703",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -370,6 +396,7 @@ describe("roster integration", () => {
         "bandit-keith",
         "shadi",
         "yami-bakura",
+        "pegasus",
         "test-duelist",
       ]),
     );
@@ -400,6 +427,7 @@ describe("roster integration", () => {
     "bandit-keith",
     "shadi",
     "yami-bakura",
+    "pegasus",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

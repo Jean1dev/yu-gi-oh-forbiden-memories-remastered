@@ -64,6 +64,7 @@ const ENGINE_FINISH_DUELISTS = [
   "bandit-keith",
   "shadi",
   "yami-bakura",
+  "pegasus",
   // engine-finish:end
 ] as const;
 
