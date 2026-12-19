@@ -22,6 +22,50 @@ async function loadWithRealCatalog(file: string) {
   return loadRoster(await readFile(file, "utf8"), (number) => catalog.value.getByNumero(number));
 }
 
+type PortedPool = Readonly<{ count: number; hash: string }>;
+
+/**
+ * Duelists ported from the original game, with their pools as independently
+ * queried from sg4e/YGOFM-gamedata: count and SHA-256 of the JSON-serialized
+ * {cardNumber, weight} entries ordered by CardId.
+ */
+const PORTED_DUELISTS: ReadonlyArray<
+  Readonly<{
+    id: string;
+    name: string;
+    fmDuelistId: number;
+    handSize: number;
+    difficulty: "easy" | "medium" | "hard";
+    deckSeed: number;
+    pools: Readonly<Record<"deck" | "common" | "sa-pow" | "sa-tec", PortedPool>>;
+  }>
+> = [
+  {
+    id: "simon-muran",
+    name: "Simon Muran",
+    fmDuelistId: 1,
+    handSize: 5,
+    difficulty: "easy",
+    deckSeed: 20260805,
+    pools: {
+      deck: { count: 32, hash: "4598a909a5cab6521d624fe4a23cc919936e6010a9c989a37f1b38fa4eec7659" },
+      common: {
+        count: 43,
+        hash: "e5136e7ea11b4f0ccc85037f9f3394cd4d4af0a0a7983e6588ba5978fc1479bd",
+      },
+      "sa-pow": {
+        count: 47,
+        hash: "ade7994ad44238e886a7268ab971e5e372ad50fe557bdc274c37c72fa52a08f9",
+      },
+      "sa-tec": {
+        count: 49,
+        hash: "5698512370cf309c4b13580037bb0f0d4eab51bad778f8eadcb742aa55709c91",
+      },
+    },
+  },
+  // ported-duelists:end
+];
+
 describe("roster integration", () => {
   it("loads every committed duelist against the real catalog", async () => {
     const result = await loadWithRealCatalog(ROSTER_FILE);
@@ -40,6 +84,7 @@ describe("roster integration", () => {
         "nitemare",
         "seto-3rd",
         "teana",
+        "simon-muran",
         "test-duelist",
       ]),
     );
@@ -58,6 +103,7 @@ describe("roster integration", () => {
     "forest-mage",
     "seto-3rd",
     "meadow-mage",
+    "simon-muran",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
@@ -278,6 +324,44 @@ describe("roster integration", () => {
     const committed = roster.value.duelists.find((duelist) => duelist.id === source.id);
     expect(toDuelist(source)).toEqual({ ok: true, value: committed });
   });
+
+  it.each(PORTED_DUELISTS)(
+    "preserves $name's original pools and reproduces its committed deck",
+    async (expected) => {
+      const source = DuelistSourceSchema.parse(
+        JSON.parse(
+          await readFile(resolve(PACKAGE_ROOT, `data/duelists/${expected.id}.json`), "utf8"),
+        ),
+      );
+      expect(source).toMatchObject({
+        id: expected.id,
+        name: expected.name,
+        fmDuelistId: expected.fmDuelistId,
+        handSize: expected.handSize,
+        difficulty: expected.difficulty,
+        deckSeed: expected.deckSeed,
+      });
+      const pools = [
+        { entries: source.deckPool ?? [], ...expected.pools.deck },
+        ...(["common", "sa-pow", "sa-tec"] as const).map((tier) => ({
+          entries: source.dropPools.find((pool) => pool.tier === tier)?.entries ?? [],
+          ...expected.pools[tier],
+        })),
+      ];
+      for (const pool of pools) {
+        expect(pool.entries).toHaveLength(pool.count);
+        expect(pool.entries.reduce((total, entry) => total + entry.weight, 0)).toBe(2048);
+        expect(createHash("sha256").update(JSON.stringify(pool.entries)).digest("hex")).toBe(
+          pool.hash,
+        );
+      }
+      const roster = await loadWithRealCatalog(ROSTER_FILE);
+      expect(roster.ok).toBe(true);
+      if (!roster.ok) return;
+      const committed = roster.value.duelists.find((duelist) => duelist.id === source.id);
+      expect(toDuelist(source)).toEqual({ ok: true, value: committed });
+    },
+  );
 
   it("accepts a fixture whose cards exist in the canonical catalog", async () => {
     const result = await loadWithRealCatalog(VALID_FIXTURE);
