@@ -93,3 +93,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Jono 2nd](jono-2nd.md) — média, id 19, Red-eyes B. Dragon e Warriors de 1800 ATK
 - [Teana 2nd](teana-2nd.md) — média, id 20, Fairies com Gyakutenno Megami e equipamentos
 - [Ocean Mage](ocean-mage.md) — média, id 21, Aquas e Fish com Umi
+- [High Mage Secmeton](high-mage-secmeton.md) — difícil, id 22, guardião do oceano com Crab Turtle, Suijin e Umi

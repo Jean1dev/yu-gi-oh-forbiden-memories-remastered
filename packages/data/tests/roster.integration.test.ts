@@ -507,6 +507,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "high-mage-secmeton",
+    name: "High Mage Secmeton",
+    fmDuelistId: 22,
+    handSize: 16,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 145,
+        hash: "b1bfa624d954c42ab46944a46e4f7eb6d98b144b6ad847a9f457b44f898570cc",
+      },
+      common: {
+        count: 58,
+        hash: "9d7eb58427f0b8f4dbc38738747140031924412f5387b875e5db5fdc73795375",
+      },
+      "sa-pow": {
+        count: 78,
+        hash: "a9aed2157342ed8b162be7c41c79c406c6b0a81b8a4d81f2d069c0027a161156",
+      },
+      "sa-tec": {
+        count: 51,
+        hash: "8f27dba2192a95bfca4aa324afe510f976fb4c1d77121133f36ade623d974a10",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -547,6 +573,7 @@ describe("roster integration", () => {
         "jono-2nd",
         "teana-2nd",
         "ocean-mage",
+        "high-mage-secmeton",
         "test-duelist",
       ]),
     );
@@ -584,6 +611,7 @@ describe("roster integration", () => {
     "jono-2nd",
     "teana-2nd",
     "ocean-mage",
+    "high-mage-secmeton",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

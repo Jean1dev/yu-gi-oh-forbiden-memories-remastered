@@ -71,6 +71,7 @@ const ENGINE_FINISH_DUELISTS = [
   "jono-2nd",
   "teana-2nd",
   "ocean-mage",
+  "high-mage-secmeton",
   // engine-finish:end
 ] as const;
 
