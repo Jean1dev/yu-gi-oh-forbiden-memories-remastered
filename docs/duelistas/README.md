@@ -81,3 +81,4 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Seto](seto.md) — média, id 7, primeiro encontro com Seto, Gaia e La Jinn
 - [Heishin](heishin.md) — difícil, id 8, o duelo de abertura que o jogador não deve vencer, com Exodia e dragões
 - [Rex Raptor](rex-raptor.md) — média, id 9, Wasteland e Raise Body Heat, com monstros de 600–750 ATK
+- [Weevil Underwood](weevil-underwood.md) — média, id 10, Insects e Forest, Killer Needle e Jirai Gumo

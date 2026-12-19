@@ -207,6 +207,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "weevil-underwood",
+    name: "Weevil Underwood",
+    fmDuelistId: 10,
+    handSize: 8,
+    difficulty: "medium",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 157,
+        hash: "30a381f660bf3b9fbb5bacfa16610b0e70bfe05901b3ffc639da0116cc874275",
+      },
+      common: {
+        count: 71,
+        hash: "867277a4e6a6de348488b22a3da465d6ab7ec67906cc3f8855cc5e0d08cbb88b",
+      },
+      "sa-pow": {
+        count: 81,
+        hash: "7ba15470f81a20d8a6e0acdd32a0666cb0ea6d259366e838ba3f1c0ad7917143",
+      },
+      "sa-tec": {
+        count: 48,
+        hash: "a4568ad4e83b40da70d5d7fb6176cdf7139fb66ece58272a858517f363e859f6",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -235,6 +261,7 @@ describe("roster integration", () => {
         "seto",
         "heishin",
         "rex-raptor",
+        "weevil-underwood",
         "test-duelist",
       ]),
     );
@@ -260,6 +287,7 @@ describe("roster integration", () => {
     "seto",
     "heishin",
     "rex-raptor",
+    "weevil-underwood",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {

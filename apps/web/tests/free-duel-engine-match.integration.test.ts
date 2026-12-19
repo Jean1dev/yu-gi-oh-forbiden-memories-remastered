@@ -59,6 +59,7 @@ const ENGINE_FINISH_DUELISTS = [
   "seto",
   "heishin",
   "rex-raptor",
+  "weevil-underwood",
   // engine-finish:end
 ] as const;
 
