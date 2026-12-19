@@ -703,6 +703,32 @@ const PORTED_DUELISTS: ReadonlyArray<
       },
     },
   },
+  {
+    id: "guardian-sebek",
+    name: "Guardian Sebek",
+    fmDuelistId: 33,
+    handSize: 20,
+    difficulty: "hard",
+    deckSeed: 20260805,
+    pools: {
+      deck: {
+        count: 123,
+        hash: "88860817ed8110a693551e2002f14089cb4294748277776423c73689d1dbc2b3",
+      },
+      common: {
+        count: 65,
+        hash: "965b77896c1871bac5369eac5de289d604c6937e8be4c3e7ba5cdb6d608229db",
+      },
+      "sa-pow": {
+        count: 70,
+        hash: "462b38462d3bf0d255fbdbc133300d3b58a7a963424ed143383da8dcb052973e",
+      },
+      "sa-tec": {
+        count: 71,
+        hash: "1c5f855979a1d0507e8695111e41178fa8b7e5968735831bf90dadc96efb2de3",
+      },
+    },
+  },
   // ported-duelists:end
 ];
 
@@ -751,6 +777,7 @@ describe("roster integration", () => {
         "high-mage-kepura",
         "labyrinth-mage",
         "seto-2nd",
+        "guardian-sebek",
         "test-duelist",
       ]),
     );
@@ -796,6 +823,7 @@ describe("roster integration", () => {
     "high-mage-kepura",
     "labyrinth-mage",
     "seto-2nd",
+    "guardian-sebek",
   ])(
     "derives a legal deck for the duelist ported from the original game (%s)",
     async (duelistId) => {
