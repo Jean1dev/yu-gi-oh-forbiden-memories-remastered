@@ -74,3 +74,34 @@ visuais consultadas. O `test-duelist`, que é uma fixture jogável e não um per
 - [Meadow Mage](meadow-mage.md) — média, id 29, Warrior/Beast-Warrior com suporte de Sogen
 - [High Mage Atenza](high-mage-atenza.md) — difícil, id 26, guardião das montanhas com dragões e Mountain
 - [Guardian Neku](guardian-neku.md) — difícil, id 34, guardião do trecho final com Fiends, Skull Knight e Yami
+- [Simon Muran](simon-muran.md) — fácil, id 1, o primeiro adversário do jogo, Sparks e monstros de 250–500 ATK
+- [Villager1](villager1.md) — fácil, id 4, aldeão inicial com monstros fracos de 250–400 ATK
+- [Villager2](villager2.md) — fácil, id 5, aldeão com pool largo de Zombies e Aquas e Final Flame
+- [Villager3](villager3.md) — fácil, id 6, aldeão com pool largo de Aquas e Red Medicine
+- [Seto](seto.md) — média, id 7, primeiro encontro com Seto, Gaia e La Jinn
+- [Heishin](heishin.md) — difícil, id 8, o duelo de abertura que o jogador não deve vencer, com Exodia e dragões
+- [Rex Raptor](rex-raptor.md) — média, id 9, Wasteland e Raise Body Heat, com monstros de 600–750 ATK
+- [Weevil Underwood](weevil-underwood.md) — média, id 10, Insects e Forest, Killer Needle e Jirai Gumo
+- [Mai Valentine](mai-valentine.md) — média, id 11, Harpie Lady e Elegant Egotist, Winged Beasts
+- [Bandit Keith](bandit-keith.md) — média, id 12, Machines e Zombies, Metalmorph e Zoa
+- [Shadi](shadi.md) — média, id 13, Aquas de baixo ATK com Umi
+- [Yami Bakura](yami-bakura.md) — média, id 14, Spellcasters e Fairies com Spellbinding Circle
+- [Pegasus](pegasus.md) — difícil, id 15, Raigeki, armadilhas e Bickuribox
+- [Isis](isis.md) — difícil, id 16, Aquas, Umi e Swords of Revealing Light
+- [Kaiba](kaiba.md) — difícil, id 17, Blue-eyes White Dragon e Crush Card
+- [Mage Soldier](mage-soldier.md) — média, id 18, Fiends e Aquas com Jirai Gumo
+- [Jono 2nd](jono-2nd.md) — média, id 19, Red-eyes B. Dragon e Warriors de 1800 ATK
+- [Teana 2nd](teana-2nd.md) — média, id 20, Fairies com Gyakutenno Megami e equipamentos
+- [Ocean Mage](ocean-mage.md) — média, id 21, Aquas e Fish com Umi
+- [High Mage Secmeton](high-mage-secmeton.md) — difícil, id 22, guardião do oceano com Crab Turtle, Suijin e Umi
+- [High Mage Anubisius](high-mage-anubisius.md) — difícil, id 24, guardião da floresta com Great Moth e Forest
+- [Mountain Mage](mountain-mage.md) — média, id 25, Dragons e Winged Beasts com Mountain
+- [Desert Mage](desert-mage.md) — média, id 27, Zombies, Rocks e Dinosaurs com Wasteland
+- [High Mage Martis](high-mage-martis.md) — difícil, id 28, guardião do deserto com Zoa, Summoned Skull e Wasteland
+- [High Mage Kepura](high-mage-kepura.md) — difícil, id 30, guardião dos campos com Gate Guardian, B. Skull Dragon e Sogen
+- [Labyrinth Mage](labyrinth-mage.md) — difícil, id 31, Stain Storm, armadilhas, Labyrinth Tank e Gate Guardian
+- [Seto 2nd](seto-2nd.md) — difícil, id 32, segundo encontro com Seto, magias de remoção e Gate Guardian
+- [Guardian Sebek](guardian-sebek.md) — difícil, id 33, guardião do trecho final com Metalzoa e Machine Conversion Factory
+- [Heishin 2nd](heishin-2nd.md) — difícil, id 35, segundo encontro com Heishin, Megamorph, Raigeki e Exodia
+- [DarkNite](darknite.md) — difícil, id 37, todos os terrenos, armadilhas e dragões de elite
+- [Duel Master K](duel-master-k.md) — fácil, id 39, duelista extra com o mesmo pool de Simon Muran

@@ -1,0 +1,1601 @@
+{
+  "id": "rex-raptor",
+  "name": "Rex Raptor",
+  "fmDuelistId": 9,
+  "handSize": 8,
+  "difficulty": "medium",
+  "portrait": "duelists/rex-raptor.png",
+  "profile": {
+    "strategy": "fm-basic",
+    "parameters": {
+      "aggression": 0.5,
+      "playsSpells": true,
+      "playsFieldSpells": false,
+      "defensiveThreshold": 0
+    }
+  },
+  "deckSeed": 20260805,
+  "deckPool": [
+    {
+      "cardNumber": "008",
+      "weight": 16
+    },
+    {
+      "cardNumber": "050",
+      "weight": 32
+    },
+    {
+      "cardNumber": "059",
+      "weight": 1
+    },
+    {
+      "cardNumber": "075",
+      "weight": 16
+    },
+    {
+      "cardNumber": "080",
+      "weight": 1
+    },
+    {
+      "cardNumber": "098",
+      "weight": 24
+    },
+    {
+      "cardNumber": "101",
+      "weight": 32
+    },
+    {
+      "cardNumber": "102",
+      "weight": 32
+    },
+    {
+      "cardNumber": "104",
+      "weight": 32
+    },
+    {
+      "cardNumber": "105",
+      "weight": 16
+    },
+    {
+      "cardNumber": "107",
+      "weight": 16
+    },
+    {
+      "cardNumber": "122",
+      "weight": 32
+    },
+    {
+      "cardNumber": "130",
+      "weight": 16
+    },
+    {
+      "cardNumber": "134",
+      "weight": 16
+    },
+    {
+      "cardNumber": "135",
+      "weight": 32
+    },
+    {
+      "cardNumber": "137",
+      "weight": 16
+    },
+    {
+      "cardNumber": "145",
+      "weight": 16
+    },
+    {
+      "cardNumber": "152",
+      "weight": 32
+    },
+    {
+      "cardNumber": "154",
+      "weight": 32
+    },
+    {
+      "cardNumber": "157",
+      "weight": 32
+    },
+    {
+      "cardNumber": "158",
+      "weight": 16
+    },
+    {
+      "cardNumber": "159",
+      "weight": 32
+    },
+    {
+      "cardNumber": "174",
+      "weight": 32
+    },
+    {
+      "cardNumber": "176",
+      "weight": 16
+    },
+    {
+      "cardNumber": "179",
+      "weight": 32
+    },
+    {
+      "cardNumber": "182",
+      "weight": 32
+    },
+    {
+      "cardNumber": "183",
+      "weight": 16
+    },
+    {
+      "cardNumber": "185",
+      "weight": 32
+    },
+    {
+      "cardNumber": "191",
+      "weight": 32
+    },
+    {
+      "cardNumber": "195",
+      "weight": 16
+    },
+    {
+      "cardNumber": "198",
+      "weight": 30
+    },
+    {
+      "cardNumber": "200",
+      "weight": 30
+    },
+    {
+      "cardNumber": "202",
+      "weight": 16
+    },
+    {
+      "cardNumber": "203",
+      "weight": 16
+    },
+    {
+      "cardNumber": "207",
+      "weight": 30
+    },
+    {
+      "cardNumber": "209",
+      "weight": 16
+    },
+    {
+      "cardNumber": "210",
+      "weight": 30
+    },
+    {
+      "cardNumber": "211",
+      "weight": 30
+    },
+    {
+      "cardNumber": "212",
+      "weight": 30
+    },
+    {
+      "cardNumber": "214",
+      "weight": 32
+    },
+    {
+      "cardNumber": "218",
+      "weight": 4
+    },
+    {
+      "cardNumber": "222",
+      "weight": 16
+    },
+    {
+      "cardNumber": "227",
+      "weight": 30
+    },
+    {
+      "cardNumber": "229",
+      "weight": 30
+    },
+    {
+      "cardNumber": "232",
+      "weight": 16
+    },
+    {
+      "cardNumber": "237",
+      "weight": 16
+    },
+    {
+      "cardNumber": "238",
+      "weight": 16
+    },
+    {
+      "cardNumber": "242",
+      "weight": 32
+    },
+    {
+      "cardNumber": "245",
+      "weight": 32
+    },
+    {
+      "cardNumber": "254",
+      "weight": 32
+    },
+    {
+      "cardNumber": "261",
+      "weight": 30
+    },
+    {
+      "cardNumber": "268",
+      "weight": 32
+    },
+    {
+      "cardNumber": "285",
+      "weight": 30
+    },
+    {
+      "cardNumber": "292",
+      "weight": 16
+    },
+    {
+      "cardNumber": "326",
+      "weight": 64
+    },
+    {
+      "cardNumber": "331",
+      "weight": 40
+    },
+    {
+      "cardNumber": "420",
+      "weight": 32
+    },
+    {
+      "cardNumber": "452",
+      "weight": 30
+    },
+    {
+      "cardNumber": "476",
+      "weight": 16
+    },
+    {
+      "cardNumber": "486",
+      "weight": 32
+    },
+    {
+      "cardNumber": "492",
+      "weight": 32
+    },
+    {
+      "cardNumber": "501",
+      "weight": 24
+    },
+    {
+      "cardNumber": "506",
+      "weight": 32
+    },
+    {
+      "cardNumber": "510",
+      "weight": 16
+    },
+    {
+      "cardNumber": "524",
+      "weight": 24
+    },
+    {
+      "cardNumber": "536",
+      "weight": 16
+    },
+    {
+      "cardNumber": "537",
+      "weight": 24
+    },
+    {
+      "cardNumber": "540",
+      "weight": 30
+    },
+    {
+      "cardNumber": "544",
+      "weight": 16
+    },
+    {
+      "cardNumber": "549",
+      "weight": 36
+    },
+    {
+      "cardNumber": "556",
+      "weight": 16
+    },
+    {
+      "cardNumber": "562",
+      "weight": 24
+    },
+    {
+      "cardNumber": "568",
+      "weight": 2
+    },
+    {
+      "cardNumber": "570",
+      "weight": 1
+    },
+    {
+      "cardNumber": "573",
+      "weight": 1
+    },
+    {
+      "cardNumber": "579",
+      "weight": 34
+    },
+    {
+      "cardNumber": "589",
+      "weight": 30
+    },
+    {
+      "cardNumber": "591",
+      "weight": 30
+    },
+    {
+      "cardNumber": "598",
+      "weight": 34
+    },
+    {
+      "cardNumber": "602",
+      "weight": 34
+    },
+    {
+      "cardNumber": "609",
+      "weight": 30
+    },
+    {
+      "cardNumber": "611",
+      "weight": 34
+    },
+    {
+      "cardNumber": "628",
+      "weight": 24
+    }
+  ],
+  "dropPools": [
+    {
+      "tier": "common",
+      "entries": [
+        {
+          "cardNumber": "005",
+          "weight": 19
+        },
+        {
+          "cardNumber": "008",
+          "weight": 19
+        },
+        {
+          "cardNumber": "019",
+          "weight": 6
+        },
+        {
+          "cardNumber": "029",
+          "weight": 19
+        },
+        {
+          "cardNumber": "045",
+          "weight": 19
+        },
+        {
+          "cardNumber": "047",
+          "weight": 19
+        },
+        {
+          "cardNumber": "048",
+          "weight": 19
+        },
+        {
+          "cardNumber": "096",
+          "weight": 19
+        },
+        {
+          "cardNumber": "097",
+          "weight": 19
+        },
+        {
+          "cardNumber": "100",
+          "weight": 19
+        },
+        {
+          "cardNumber": "105",
+          "weight": 38
+        },
+        {
+          "cardNumber": "107",
+          "weight": 19
+        },
+        {
+          "cardNumber": "108",
+          "weight": 19
+        },
+        {
+          "cardNumber": "113",
+          "weight": 19
+        },
+        {
+          "cardNumber": "114",
+          "weight": 19
+        },
+        {
+          "cardNumber": "116",
+          "weight": 19
+        },
+        {
+          "cardNumber": "129",
+          "weight": 19
+        },
+        {
+          "cardNumber": "134",
+          "weight": 19
+        },
+        {
+          "cardNumber": "139",
+          "weight": 19
+        },
+        {
+          "cardNumber": "143",
+          "weight": 19
+        },
+        {
+          "cardNumber": "144",
+          "weight": 19
+        },
+        {
+          "cardNumber": "145",
+          "weight": 19
+        },
+        {
+          "cardNumber": "147",
+          "weight": 19
+        },
+        {
+          "cardNumber": "148",
+          "weight": 19
+        },
+        {
+          "cardNumber": "155",
+          "weight": 19
+        },
+        {
+          "cardNumber": "156",
+          "weight": 19
+        },
+        {
+          "cardNumber": "158",
+          "weight": 19
+        },
+        {
+          "cardNumber": "160",
+          "weight": 19
+        },
+        {
+          "cardNumber": "161",
+          "weight": 19
+        },
+        {
+          "cardNumber": "173",
+          "weight": 19
+        },
+        {
+          "cardNumber": "175",
+          "weight": 19
+        },
+        {
+          "cardNumber": "176",
+          "weight": 19
+        },
+        {
+          "cardNumber": "177",
+          "weight": 19
+        },
+        {
+          "cardNumber": "178",
+          "weight": 19
+        },
+        {
+          "cardNumber": "180",
+          "weight": 19
+        },
+        {
+          "cardNumber": "183",
+          "weight": 19
+        },
+        {
+          "cardNumber": "184",
+          "weight": 19
+        },
+        {
+          "cardNumber": "187",
+          "weight": 19
+        },
+        {
+          "cardNumber": "188",
+          "weight": 19
+        },
+        {
+          "cardNumber": "189",
+          "weight": 19
+        },
+        {
+          "cardNumber": "190",
+          "weight": 19
+        },
+        {
+          "cardNumber": "195",
+          "weight": 19
+        },
+        {
+          "cardNumber": "199",
+          "weight": 19
+        },
+        {
+          "cardNumber": "203",
+          "weight": 19
+        },
+        {
+          "cardNumber": "205",
+          "weight": 19
+        },
+        {
+          "cardNumber": "206",
+          "weight": 19
+        },
+        {
+          "cardNumber": "208",
+          "weight": 19
+        },
+        {
+          "cardNumber": "209",
+          "weight": 19
+        },
+        {
+          "cardNumber": "215",
+          "weight": 19
+        },
+        {
+          "cardNumber": "218",
+          "weight": 52
+        },
+        {
+          "cardNumber": "222",
+          "weight": 19
+        },
+        {
+          "cardNumber": "224",
+          "weight": 19
+        },
+        {
+          "cardNumber": "226",
+          "weight": 19
+        },
+        {
+          "cardNumber": "232",
+          "weight": 19
+        },
+        {
+          "cardNumber": "239",
+          "weight": 19
+        },
+        {
+          "cardNumber": "240",
+          "weight": 19
+        },
+        {
+          "cardNumber": "243",
+          "weight": 19
+        },
+        {
+          "cardNumber": "247",
+          "weight": 19
+        },
+        {
+          "cardNumber": "253",
+          "weight": 19
+        },
+        {
+          "cardNumber": "264",
+          "weight": 19
+        },
+        {
+          "cardNumber": "265",
+          "weight": 19
+        },
+        {
+          "cardNumber": "266",
+          "weight": 19
+        },
+        {
+          "cardNumber": "267",
+          "weight": 19
+        },
+        {
+          "cardNumber": "271",
+          "weight": 19
+        },
+        {
+          "cardNumber": "277",
+          "weight": 19
+        },
+        {
+          "cardNumber": "282",
+          "weight": 19
+        },
+        {
+          "cardNumber": "283",
+          "weight": 19
+        },
+        {
+          "cardNumber": "292",
+          "weight": 19
+        },
+        {
+          "cardNumber": "298",
+          "weight": 19
+        },
+        {
+          "cardNumber": "300",
+          "weight": 19
+        },
+        {
+          "cardNumber": "308",
+          "weight": 19
+        },
+        {
+          "cardNumber": "331",
+          "weight": 48
+        },
+        {
+          "cardNumber": "332",
+          "weight": 48
+        },
+        {
+          "cardNumber": "417",
+          "weight": 19
+        },
+        {
+          "cardNumber": "421",
+          "weight": 19
+        },
+        {
+          "cardNumber": "432",
+          "weight": 19
+        },
+        {
+          "cardNumber": "451",
+          "weight": 19
+        },
+        {
+          "cardNumber": "463",
+          "weight": 19
+        },
+        {
+          "cardNumber": "476",
+          "weight": 19
+        },
+        {
+          "cardNumber": "477",
+          "weight": 19
+        },
+        {
+          "cardNumber": "478",
+          "weight": 19
+        },
+        {
+          "cardNumber": "479",
+          "weight": 19
+        },
+        {
+          "cardNumber": "481",
+          "weight": 19
+        },
+        {
+          "cardNumber": "490",
+          "weight": 19
+        },
+        {
+          "cardNumber": "503",
+          "weight": 19
+        },
+        {
+          "cardNumber": "510",
+          "weight": 19
+        },
+        {
+          "cardNumber": "534",
+          "weight": 19
+        },
+        {
+          "cardNumber": "536",
+          "weight": 19
+        },
+        {
+          "cardNumber": "538",
+          "weight": 19
+        },
+        {
+          "cardNumber": "544",
+          "weight": 19
+        },
+        {
+          "cardNumber": "556",
+          "weight": 19
+        },
+        {
+          "cardNumber": "568",
+          "weight": 36
+        },
+        {
+          "cardNumber": "569",
+          "weight": 19
+        },
+        {
+          "cardNumber": "573",
+          "weight": 52
+        },
+        {
+          "cardNumber": "585",
+          "weight": 19
+        },
+        {
+          "cardNumber": "590",
+          "weight": 19
+        },
+        {
+          "cardNumber": "604",
+          "weight": 19
+        },
+        {
+          "cardNumber": "605",
+          "weight": 19
+        },
+        {
+          "cardNumber": "606",
+          "weight": 19
+        },
+        {
+          "cardNumber": "682",
+          "weight": 20
+        }
+      ]
+    },
+    {
+      "tier": "sa-pow",
+      "entries": [
+        {
+          "cardNumber": "005",
+          "weight": 18
+        },
+        {
+          "cardNumber": "008",
+          "weight": 18
+        },
+        {
+          "cardNumber": "019",
+          "weight": 6
+        },
+        {
+          "cardNumber": "029",
+          "weight": 18
+        },
+        {
+          "cardNumber": "032",
+          "weight": 70
+        },
+        {
+          "cardNumber": "045",
+          "weight": 18
+        },
+        {
+          "cardNumber": "047",
+          "weight": 18
+        },
+        {
+          "cardNumber": "048",
+          "weight": 18
+        },
+        {
+          "cardNumber": "059",
+          "weight": 36
+        },
+        {
+          "cardNumber": "080",
+          "weight": 72
+        },
+        {
+          "cardNumber": "081",
+          "weight": 72
+        },
+        {
+          "cardNumber": "096",
+          "weight": 16
+        },
+        {
+          "cardNumber": "097",
+          "weight": 16
+        },
+        {
+          "cardNumber": "100",
+          "weight": 17
+        },
+        {
+          "cardNumber": "105",
+          "weight": 36
+        },
+        {
+          "cardNumber": "107",
+          "weight": 16
+        },
+        {
+          "cardNumber": "108",
+          "weight": 16
+        },
+        {
+          "cardNumber": "113",
+          "weight": 17
+        },
+        {
+          "cardNumber": "114",
+          "weight": 17
+        },
+        {
+          "cardNumber": "116",
+          "weight": 17
+        },
+        {
+          "cardNumber": "129",
+          "weight": 17
+        },
+        {
+          "cardNumber": "134",
+          "weight": 17
+        },
+        {
+          "cardNumber": "139",
+          "weight": 17
+        },
+        {
+          "cardNumber": "143",
+          "weight": 17
+        },
+        {
+          "cardNumber": "144",
+          "weight": 17
+        },
+        {
+          "cardNumber": "145",
+          "weight": 17
+        },
+        {
+          "cardNumber": "147",
+          "weight": 17
+        },
+        {
+          "cardNumber": "148",
+          "weight": 17
+        },
+        {
+          "cardNumber": "155",
+          "weight": 17
+        },
+        {
+          "cardNumber": "156",
+          "weight": 17
+        },
+        {
+          "cardNumber": "158",
+          "weight": 17
+        },
+        {
+          "cardNumber": "160",
+          "weight": 17
+        },
+        {
+          "cardNumber": "161",
+          "weight": 17
+        },
+        {
+          "cardNumber": "173",
+          "weight": 17
+        },
+        {
+          "cardNumber": "175",
+          "weight": 17
+        },
+        {
+          "cardNumber": "176",
+          "weight": 17
+        },
+        {
+          "cardNumber": "177",
+          "weight": 17
+        },
+        {
+          "cardNumber": "178",
+          "weight": 17
+        },
+        {
+          "cardNumber": "180",
+          "weight": 17
+        },
+        {
+          "cardNumber": "183",
+          "weight": 17
+        },
+        {
+          "cardNumber": "184",
+          "weight": 17
+        },
+        {
+          "cardNumber": "187",
+          "weight": 17
+        },
+        {
+          "cardNumber": "188",
+          "weight": 17
+        },
+        {
+          "cardNumber": "189",
+          "weight": 17
+        },
+        {
+          "cardNumber": "190",
+          "weight": 17
+        },
+        {
+          "cardNumber": "195",
+          "weight": 17
+        },
+        {
+          "cardNumber": "199",
+          "weight": 17
+        },
+        {
+          "cardNumber": "203",
+          "weight": 17
+        },
+        {
+          "cardNumber": "205",
+          "weight": 17
+        },
+        {
+          "cardNumber": "206",
+          "weight": 17
+        },
+        {
+          "cardNumber": "208",
+          "weight": 17
+        },
+        {
+          "cardNumber": "209",
+          "weight": 17
+        },
+        {
+          "cardNumber": "215",
+          "weight": 17
+        },
+        {
+          "cardNumber": "218",
+          "weight": 52
+        },
+        {
+          "cardNumber": "222",
+          "weight": 17
+        },
+        {
+          "cardNumber": "224",
+          "weight": 17
+        },
+        {
+          "cardNumber": "226",
+          "weight": 17
+        },
+        {
+          "cardNumber": "232",
+          "weight": 17
+        },
+        {
+          "cardNumber": "239",
+          "weight": 17
+        },
+        {
+          "cardNumber": "240",
+          "weight": 17
+        },
+        {
+          "cardNumber": "243",
+          "weight": 17
+        },
+        {
+          "cardNumber": "247",
+          "weight": 17
+        },
+        {
+          "cardNumber": "253",
+          "weight": 17
+        },
+        {
+          "cardNumber": "264",
+          "weight": 17
+        },
+        {
+          "cardNumber": "265",
+          "weight": 17
+        },
+        {
+          "cardNumber": "266",
+          "weight": 17
+        },
+        {
+          "cardNumber": "267",
+          "weight": 17
+        },
+        {
+          "cardNumber": "271",
+          "weight": 17
+        },
+        {
+          "cardNumber": "277",
+          "weight": 17
+        },
+        {
+          "cardNumber": "282",
+          "weight": 17
+        },
+        {
+          "cardNumber": "283",
+          "weight": 17
+        },
+        {
+          "cardNumber": "292",
+          "weight": 17
+        },
+        {
+          "cardNumber": "298",
+          "weight": 17
+        },
+        {
+          "cardNumber": "300",
+          "weight": 17
+        },
+        {
+          "cardNumber": "331",
+          "weight": 34
+        },
+        {
+          "cardNumber": "332",
+          "weight": 34
+        },
+        {
+          "cardNumber": "417",
+          "weight": 17
+        },
+        {
+          "cardNumber": "421",
+          "weight": 17
+        },
+        {
+          "cardNumber": "432",
+          "weight": 17
+        },
+        {
+          "cardNumber": "451",
+          "weight": 17
+        },
+        {
+          "cardNumber": "463",
+          "weight": 17
+        },
+        {
+          "cardNumber": "476",
+          "weight": 17
+        },
+        {
+          "cardNumber": "477",
+          "weight": 17
+        },
+        {
+          "cardNumber": "478",
+          "weight": 17
+        },
+        {
+          "cardNumber": "479",
+          "weight": 17
+        },
+        {
+          "cardNumber": "481",
+          "weight": 17
+        },
+        {
+          "cardNumber": "490",
+          "weight": 17
+        },
+        {
+          "cardNumber": "503",
+          "weight": 17
+        },
+        {
+          "cardNumber": "510",
+          "weight": 17
+        },
+        {
+          "cardNumber": "534",
+          "weight": 17
+        },
+        {
+          "cardNumber": "536",
+          "weight": 17
+        },
+        {
+          "cardNumber": "538",
+          "weight": 17
+        },
+        {
+          "cardNumber": "544",
+          "weight": 17
+        },
+        {
+          "cardNumber": "556",
+          "weight": 17
+        },
+        {
+          "cardNumber": "568",
+          "weight": 35
+        },
+        {
+          "cardNumber": "569",
+          "weight": 17
+        },
+        {
+          "cardNumber": "573",
+          "weight": 52
+        },
+        {
+          "cardNumber": "585",
+          "weight": 17
+        },
+        {
+          "cardNumber": "590",
+          "weight": 17
+        },
+        {
+          "cardNumber": "604",
+          "weight": 17
+        },
+        {
+          "cardNumber": "605",
+          "weight": 17
+        },
+        {
+          "cardNumber": "606",
+          "weight": 17
+        }
+      ]
+    },
+    {
+      "tier": "sa-tec",
+      "entries": [
+        {
+          "cardNumber": "005",
+          "weight": 18
+        },
+        {
+          "cardNumber": "008",
+          "weight": 18
+        },
+        {
+          "cardNumber": "019",
+          "weight": 6
+        },
+        {
+          "cardNumber": "029",
+          "weight": 18
+        },
+        {
+          "cardNumber": "045",
+          "weight": 18
+        },
+        {
+          "cardNumber": "047",
+          "weight": 18
+        },
+        {
+          "cardNumber": "048",
+          "weight": 18
+        },
+        {
+          "cardNumber": "096",
+          "weight": 16
+        },
+        {
+          "cardNumber": "097",
+          "weight": 16
+        },
+        {
+          "cardNumber": "100",
+          "weight": 16
+        },
+        {
+          "cardNumber": "105",
+          "weight": 32
+        },
+        {
+          "cardNumber": "107",
+          "weight": 16
+        },
+        {
+          "cardNumber": "108",
+          "weight": 16
+        },
+        {
+          "cardNumber": "113",
+          "weight": 16
+        },
+        {
+          "cardNumber": "114",
+          "weight": 16
+        },
+        {
+          "cardNumber": "116",
+          "weight": 16
+        },
+        {
+          "cardNumber": "129",
+          "weight": 16
+        },
+        {
+          "cardNumber": "134",
+          "weight": 16
+        },
+        {
+          "cardNumber": "139",
+          "weight": 16
+        },
+        {
+          "cardNumber": "143",
+          "weight": 16
+        },
+        {
+          "cardNumber": "144",
+          "weight": 16
+        },
+        {
+          "cardNumber": "145",
+          "weight": 16
+        },
+        {
+          "cardNumber": "147",
+          "weight": 16
+        },
+        {
+          "cardNumber": "148",
+          "weight": 16
+        },
+        {
+          "cardNumber": "155",
+          "weight": 16
+        },
+        {
+          "cardNumber": "156",
+          "weight": 16
+        },
+        {
+          "cardNumber": "158",
+          "weight": 16
+        },
+        {
+          "cardNumber": "160",
+          "weight": 16
+        },
+        {
+          "cardNumber": "161",
+          "weight": 16
+        },
+        {
+          "cardNumber": "173",
+          "weight": 16
+        },
+        {
+          "cardNumber": "175",
+          "weight": 16
+        },
+        {
+          "cardNumber": "176",
+          "weight": 16
+        },
+        {
+          "cardNumber": "177",
+          "weight": 16
+        },
+        {
+          "cardNumber": "178",
+          "weight": 16
+        },
+        {
+          "cardNumber": "180",
+          "weight": 16
+        },
+        {
+          "cardNumber": "183",
+          "weight": 16
+        },
+        {
+          "cardNumber": "184",
+          "weight": 16
+        },
+        {
+          "cardNumber": "187",
+          "weight": 16
+        },
+        {
+          "cardNumber": "188",
+          "weight": 16
+        },
+        {
+          "cardNumber": "189",
+          "weight": 16
+        },
+        {
+          "cardNumber": "190",
+          "weight": 16
+        },
+        {
+          "cardNumber": "195",
+          "weight": 16
+        },
+        {
+          "cardNumber": "199",
+          "weight": 16
+        },
+        {
+          "cardNumber": "203",
+          "weight": 16
+        },
+        {
+          "cardNumber": "205",
+          "weight": 16
+        },
+        {
+          "cardNumber": "206",
+          "weight": 16
+        },
+        {
+          "cardNumber": "208",
+          "weight": 16
+        },
+        {
+          "cardNumber": "209",
+          "weight": 16
+        },
+        {
+          "cardNumber": "215",
+          "weight": 16
+        },
+        {
+          "cardNumber": "218",
+          "weight": 48
+        },
+        {
+          "cardNumber": "222",
+          "weight": 16
+        },
+        {
+          "cardNumber": "224",
+          "weight": 16
+        },
+        {
+          "cardNumber": "226",
+          "weight": 16
+        },
+        {
+          "cardNumber": "232",
+          "weight": 16
+        },
+        {
+          "cardNumber": "239",
+          "weight": 16
+        },
+        {
+          "cardNumber": "240",
+          "weight": 16
+        },
+        {
+          "cardNumber": "243",
+          "weight": 16
+        },
+        {
+          "cardNumber": "247",
+          "weight": 16
+        },
+        {
+          "cardNumber": "253",
+          "weight": 16
+        },
+        {
+          "cardNumber": "264",
+          "weight": 16
+        },
+        {
+          "cardNumber": "265",
+          "weight": 16
+        },
+        {
+          "cardNumber": "266",
+          "weight": 16
+        },
+        {
+          "cardNumber": "267",
+          "weight": 16
+        },
+        {
+          "cardNumber": "271",
+          "weight": 16
+        },
+        {
+          "cardNumber": "277",
+          "weight": 16
+        },
+        {
+          "cardNumber": "282",
+          "weight": 16
+        },
+        {
+          "cardNumber": "283",
+          "weight": 16
+        },
+        {
+          "cardNumber": "292",
+          "weight": 16
+        },
+        {
+          "cardNumber": "298",
+          "weight": 16
+        },
+        {
+          "cardNumber": "300",
+          "weight": 16
+        },
+        {
+          "cardNumber": "308",
+          "weight": 36
+        },
+        {
+          "cardNumber": "324",
+          "weight": 36
+        },
+        {
+          "cardNumber": "326",
+          "weight": 36
+        },
+        {
+          "cardNumber": "331",
+          "weight": 64
+        },
+        {
+          "cardNumber": "332",
+          "weight": 64
+        },
+        {
+          "cardNumber": "417",
+          "weight": 16
+        },
+        {
+          "cardNumber": "421",
+          "weight": 16
+        },
+        {
+          "cardNumber": "432",
+          "weight": 16
+        },
+        {
+          "cardNumber": "451",
+          "weight": 16
+        },
+        {
+          "cardNumber": "463",
+          "weight": 16
+        },
+        {
+          "cardNumber": "476",
+          "weight": 16
+        },
+        {
+          "cardNumber": "477",
+          "weight": 16
+        },
+        {
+          "cardNumber": "478",
+          "weight": 16
+        },
+        {
+          "cardNumber": "479",
+          "weight": 16
+        },
+        {
+          "cardNumber": "481",
+          "weight": 16
+        },
+        {
+          "cardNumber": "490",
+          "weight": 16
+        },
+        {
+          "cardNumber": "503",
+          "weight": 16
+        },
+        {
+          "cardNumber": "510",
+          "weight": 16
+        },
+        {
+          "cardNumber": "534",
+          "weight": 16
+        },
+        {
+          "cardNumber": "536",
+          "weight": 16
+        },
+        {
+          "cardNumber": "538",
+          "weight": 16
+        },
+        {
+          "cardNumber": "544",
+          "weight": 16
+        },
+        {
+          "cardNumber": "556",
+          "weight": 16
+        },
+        {
+          "cardNumber": "568",
+          "weight": 26
+        },
+        {
+          "cardNumber": "569",
+          "weight": 16
+        },
+        {
+          "cardNumber": "573",
+          "weight": 52
+        },
+        {
+          "cardNumber": "585",
+          "weight": 16
+        },
+        {
+          "cardNumber": "590",
+          "weight": 16
+        },
+        {
+          "cardNumber": "604",
+          "weight": 16
+        },
+        {
+          "cardNumber": "605",
+          "weight": 16
+        },
+        {
+          "cardNumber": "606",
+          "weight": 16
+        },
+        {
+          "cardNumber": "679",
+          "weight": 32
+        },
+        {
+          "cardNumber": "682",
+          "weight": 36
+        },
+        {
+          "cardNumber": "683",
+          "weight": 48
+        },
+        {
+          "cardNumber": "690",
+          "weight": 32
+        },
+        {
+          "cardNumber": "699",
+          "weight": 32
+        }
+      ]
+    }
+  ]
+}

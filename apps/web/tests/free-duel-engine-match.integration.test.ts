@@ -50,6 +50,42 @@ async function advanceToPlayerMain(
   return current;
 }
 
+// Ported duelists whose engine match is the shared one below.
+const ENGINE_FINISH_DUELISTS = [
+  "simon-muran",
+  "villager1",
+  "villager2",
+  "villager3",
+  "seto",
+  "heishin",
+  "rex-raptor",
+  "weevil-underwood",
+  "mai-valentine",
+  "bandit-keith",
+  "shadi",
+  "yami-bakura",
+  "pegasus",
+  "isis",
+  "kaiba",
+  "mage-soldier",
+  "jono-2nd",
+  "teana-2nd",
+  "ocean-mage",
+  "high-mage-secmeton",
+  "high-mage-anubisius",
+  "mountain-mage",
+  "desert-mage",
+  "high-mage-martis",
+  "high-mage-kepura",
+  "labyrinth-mage",
+  "seto-2nd",
+  "guardian-sebek",
+  "heishin-2nd",
+  "darknite",
+  "duel-master-k",
+  // engine-finish:end
+] as const;
+
 describe("free duel with real engine", () => {
   it("lets fm-basic complete a CPU turn with a legal summon", async () => {
     const catalog = await getSealedCatalog();
@@ -661,4 +697,90 @@ describe("free duel with real engine", () => {
       finalState: { outcome: { status: "decisive", winner: "P2", reason: "lp_depleted" } },
     });
   });
+
+  // Duelists ported from the original game by data alone: each one is played
+  // against a deliberately losing deck until the engine itself ends the duel.
+  it.each(ENGINE_FINISH_DUELISTS)(
+    "plays %s to an engine-decided finish without refused CPU actions",
+    async (duelistId) => {
+      const catalog = await getSealedCatalog();
+      expect(catalog.ok).toBe(true);
+      if (!catalog.ok) return;
+
+      const loaded = loadRoster(rawRoster, (number) => catalog.value.getByNumero(number));
+      expect(loaded.ok).toBe(true);
+      if (!loaded.ok) return;
+      const duelist = loaded.value.duelists.find((candidate) => candidate.id === duelistId);
+      expect(duelist).toBeDefined();
+      if (duelist === undefined) return;
+
+      // The 14 weakest monsters, three copies each: a deliberately losing deck, so
+      // the duel reaches an engine-decided outcome instead of a surrender.
+      const cards = listAllCards(catalog.value);
+      const weakMonsters = cards
+        .filter((card) => card.tipo === "monstro")
+        .sort((left, right) => (left.atk ?? 0) - (right.atk ?? 0))
+        .slice(0, 14);
+      const playerDeck = buildReadyDeck({
+        composition: groupIntoComposition(
+          weakMonsters.flatMap((card) => [card.numero, card.numero, card.numero]).slice(0, 40),
+        ),
+        catalog: (number) => catalog.value.getByNumero(number),
+      });
+      expect(playerDeck.ok).toBe(true);
+      if (!playerDeck.ok) return;
+
+      const cpuSteps: Array<Readonly<{ events: readonly { type: string }[] }>> = [];
+      const incidents: string[] = [];
+      const runtime = createDuelRuntime({ cards, sleep: async () => undefined });
+      const dependencies = {
+        ...runtime.advanceDependencies,
+        apply: ((state, action) => {
+          const result = runtime.advanceDependencies.apply(state, action);
+          expect(result.ok, `Engine refused ${action.type}`).toBe(true);
+          return result;
+        }) satisfies typeof runtime.advanceDependencies.apply,
+        cpuProfile: duelist.profile,
+        onStep: (step: { readonly events: readonly { type: string }[] }) => cpuSteps.push(step),
+        logIncident: ({ code }: { readonly code: string }) => incidents.push(code),
+      };
+      const started = runtime.start(
+        {
+          duelistId: duelist.id,
+          playerComposition: playerDeck.value.composition,
+          cpuComposition: groupIntoComposition(duelist.deck),
+          seed: 2,
+        },
+        duelist,
+      );
+      expect(started).toMatchObject({ status: "in_progress" });
+      if (started.status !== "in_progress") return;
+
+      // The player only ever passes, so every decision under test is the CPU's.
+      let session: DuelSession = await advanceCpuDecisions(started, dependencies);
+      expect(session).toMatchObject({ status: "in_progress", currentDecider: "P1" });
+      let returnedToPlayer = false;
+      for (let index = 0; index < 60 && session.status === "in_progress"; index += 1) {
+        const stepsBefore = cpuSteps.length;
+        const applied = await submitPlayerAction(session, { type: "advance_phase" }, dependencies);
+        expect(cpuSteps.length - stepsBefore).toBeLessThan(100);
+        expect(applied.refusal).toBeUndefined();
+        session = applied.session;
+        if (session.status === "in_progress") {
+          expect(session.currentDecider).toBe("P1");
+          returnedToPlayer = true;
+        }
+      }
+
+      expect(incidents).toEqual([]);
+      const eventTypes = cpuSteps.flatMap((step) => step.events.map((event) => event.type));
+      expect(eventTypes).toContain("onSummon");
+      expect(eventTypes).toContain("onAttackDeclared");
+      expect(returnedToPlayer).toBe(true);
+      expect(session).toMatchObject({
+        status: "ended",
+        finalState: { outcome: { status: "decisive", winner: "P2" } },
+      });
+    },
+  );
 });
